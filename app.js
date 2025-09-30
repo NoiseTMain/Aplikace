@@ -1,0 +1,1 @@
+document.getElementById('app').innerHTML = '<p>Aplikace pro plánování směn bude tady...</p>';
